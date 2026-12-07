@@ -1,5 +1,15 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ZEC-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 817.45,
+   "stop": 857.0450722389791,
+   "target": 738.259855522042,
+   "time": 1796598000000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1675,5 +1685,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1795841776703
+ "updated": 1796602512018
 }
