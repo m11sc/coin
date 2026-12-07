@@ -1,15 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "ZEC-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 817.45,
-   "stop": 857.0450722389791,
-   "target": 738.259855522042,
-   "time": 1796598000000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1676,6 +1666,20 @@
    "result": "stop",
    "move_pct": -3.422,
    "margin_pct": -35.22
+  },
+  {
+   "symbol": "ZEC-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 817.45,
+   "exit": 738.259855522042,
+   "stop": 857.0450722389791,
+   "target": 738.259855522042,
+   "open_time": 1796598000000,
+   "close_time": 1796679350774,
+   "result": "target",
+   "move_pct": 9.687,
+   "margin_pct": 95.87
   }
  ],
  "settings": {
@@ -1685,5 +1689,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1796602512018
+ "updated": 1796679354769
 }
