@@ -1,5 +1,15 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "XLM-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.12275,
+   "stop": 0.11998787613863149,
+   "target": 0.12827424772273702,
+   "time": 1796752800000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1689,5 +1699,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1796679354769
+ "updated": 1796758439880
 }
