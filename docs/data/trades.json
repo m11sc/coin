@@ -1,6 +1,33 @@
 {
  "open": [
   {
+   "symbol": "LTC-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 36.346,
+   "stop": 36.976549604403495,
+   "target": 35.08490079119301,
+   "time": 1796832000000
+  },
+  {
+   "symbol": "NEAR-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 2.857,
+   "stop": 2.9446668053026848,
+   "target": 2.6816663893946306,
+   "time": 1796832000000
+  },
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 62.01,
+   "stop": 63.24790154165768,
+   "target": 59.53419691668462,
+   "time": 1796832000000
+  },
+  {
    "symbol": "XLM-USD",
    "interval": "1h",
    "side": "long",
@@ -1699,5 +1726,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1796758439880
+ "updated": 1796839152979
 }
