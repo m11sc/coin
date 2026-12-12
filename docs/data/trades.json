@@ -1,15 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "XLM-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.11882,
-   "stop": 0.12195542137397453,
-   "target": 0.11254915725205092,
-   "time": 1796997600000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1760,6 +1750,20 @@
    "result": "stop",
    "move_pct": -5.788,
    "margin_pct": -58.88
+  },
+  {
+   "symbol": "XLM-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.11882,
+   "exit": 0.12195542137397453,
+   "stop": 0.12195542137397453,
+   "target": 0.11254915725205092,
+   "open_time": 1796997600000,
+   "close_time": 1797060231908,
+   "result": "stop",
+   "move_pct": -2.639,
+   "margin_pct": -27.39
   }
  ],
  "settings": {
@@ -1769,5 +1773,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797001225692
+ "updated": 1797060238640
 }
