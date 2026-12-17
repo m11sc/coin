@@ -1,5 +1,42 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 57.09,
+   "stop": 58.045658736954195,
+   "target": 55.17868252609163,
+   "time": 1797519600000
+  },
+  {
+   "symbol": "XLM-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.118435,
+   "stop": 0.12063439898063828,
+   "target": 0.11403620203872343,
+   "time": 1797519600000
+  },
+  {
+   "symbol": "XRP-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.7681,
+   "stop": 0.7803083112226898,
+   "target": 0.7436833775546203,
+   "time": 1797519600000
+  },
+  {
+   "symbol": "ZEC-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 658.68,
+   "stop": 677.8795198923872,
+   "target": 620.2809602152255,
+   "time": 1797519600000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1787,5 +1824,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797477800045
+ "updated": 1797525103536
 }
