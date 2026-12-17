@@ -1,42 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "SOL-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 57.09,
-   "stop": 58.045658736954195,
-   "target": 55.17868252609163,
-   "time": 1797519600000
-  },
-  {
-   "symbol": "XLM-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.118435,
-   "stop": 0.12063439898063828,
-   "target": 0.11403620203872343,
-   "time": 1797519600000
-  },
-  {
-   "symbol": "XRP-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.7681,
-   "stop": 0.7803083112226898,
-   "target": 0.7436833775546203,
-   "time": 1797519600000
-  },
-  {
-   "symbol": "ZEC-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 658.68,
-   "stop": 677.8795198923872,
-   "target": 620.2809602152255,
-   "time": 1797519600000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1815,6 +1778,62 @@
    "result": "target",
    "move_pct": 4.921,
    "margin_pct": 48.21
+  },
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 57.09,
+   "exit": 58.045658736954195,
+   "stop": 58.045658736954195,
+   "target": 55.17868252609163,
+   "open_time": 1797519600000,
+   "close_time": 1797540242560,
+   "result": "stop",
+   "move_pct": -1.674,
+   "margin_pct": -17.74
+  },
+  {
+   "symbol": "XLM-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.118435,
+   "exit": 0.12063439898063828,
+   "stop": 0.12063439898063828,
+   "target": 0.11403620203872343,
+   "open_time": 1797519600000,
+   "close_time": 1797540277765,
+   "result": "stop",
+   "move_pct": -1.857,
+   "margin_pct": -19.57
+  },
+  {
+   "symbol": "XRP-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.7681,
+   "exit": 0.7803083112226898,
+   "stop": 0.7803083112226898,
+   "target": 0.7436833775546203,
+   "open_time": 1797519600000,
+   "close_time": 1797540279327,
+   "result": "stop",
+   "move_pct": -1.589,
+   "margin_pct": -16.89
+  },
+  {
+   "symbol": "ZEC-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 658.68,
+   "exit": 677.8795198923872,
+   "stop": 677.8795198923872,
+   "target": 620.2809602152255,
+   "open_time": 1797519600000,
+   "close_time": 1797540283358,
+   "result": "stop",
+   "move_pct": -2.915,
+   "margin_pct": -30.15
   }
  ],
  "settings": {
@@ -1824,5 +1843,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797525103536
+ "updated": 1797540288921
 }
