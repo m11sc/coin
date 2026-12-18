@@ -1,5 +1,24 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ETH-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 1460.24,
+   "stop": 1431.0607857589932,
+   "target": 1518.5984284820138,
+   "time": 1797602400000
+  },
+  {
+   "symbol": "UNI-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 4.0625,
+   "stop": 3.9808868905216523,
+   "target": 4.225726218956695,
+   "time": 1797602400000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1843,5 +1862,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797540288921
+ "updated": 1797607690415
 }
