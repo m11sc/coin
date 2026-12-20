@@ -1,13 +1,13 @@
 {
  "open": [
   {
-   "symbol": "ETH-USD",
+   "symbol": "ZEC-USD",
    "interval": "1h",
-   "side": "long",
-   "entry": 1554.24,
-   "stop": 1536.8449268326756,
-   "target": 1589.0301463346489,
-   "time": 1797768000000
+   "side": "short",
+   "entry": 663.75,
+   "stop": 679.1956387108005,
+   "target": 632.8587225783991,
+   "time": 1797786000000
   }
  ],
  "closed": [
@@ -1900,6 +1900,20 @@
    "result": "stop",
    "move_pct": -1.945,
    "margin_pct": -20.45
+  },
+  {
+   "symbol": "ETH-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 1554.24,
+   "exit": 1536.8449268326756,
+   "stop": 1536.8449268326756,
+   "target": 1589.0301463346489,
+   "open_time": 1797768000000,
+   "close_time": 1797789529217,
+   "result": "stop",
+   "move_pct": -1.119,
+   "margin_pct": -12.19
   }
  ],
  "settings": {
@@ -1909,5 +1923,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797774791986
+ "updated": 1797789628517
 }
