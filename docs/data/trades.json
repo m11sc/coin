@@ -1,5 +1,15 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ETH-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 1554.24,
+   "stop": 1536.8449268326756,
+   "target": 1589.0301463346489,
+   "time": 1797768000000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1899,5 +1909,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797722873278
+ "updated": 1797774791986
 }
