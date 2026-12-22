@@ -1,5 +1,69 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "ETH-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 1523.72,
+   "stop": 1496.3459810661175,
+   "target": 1578.4680378677651,
+   "time": 1797969600000
+  },
+  {
+   "symbol": "HYPE-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 67.66,
+   "stop": 66.3551387742608,
+   "target": 70.26972245147839,
+   "time": 1797969600000
+  },
+  {
+   "symbol": "LTC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 43.013,
+   "stop": 42.21093598254449,
+   "target": 44.617128034911005,
+   "time": 1797969600000
+  },
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 59.84,
+   "stop": 58.77576397233338,
+   "target": 61.96847205533326,
+   "time": 1797969600000
+  },
+  {
+   "symbol": "STRK-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.05319,
+   "stop": 0.05046781579897145,
+   "target": 0.0586343684020571,
+   "time": 1797969600000
+  },
+  {
+   "symbol": "XRP-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.7682,
+   "stop": 0.7568150424381878,
+   "target": 0.7909699151236245,
+   "time": 1797969600000
+  },
+  {
+   "symbol": "ZEC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 729.98,
+   "stop": 701.6078796240128,
+   "target": 786.7242407519744,
+   "time": 1797969600000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -1927,5 +1991,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797800627753
+ "updated": 1797976696545
 }
