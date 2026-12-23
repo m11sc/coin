@@ -1,66 +1,12 @@
 {
  "open": [
   {
-   "symbol": "ETH-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 1523.72,
-   "stop": 1496.3459810661175,
-   "target": 1578.4680378677651,
-   "time": 1797969600000
-  },
-  {
    "symbol": "HYPE-USD",
    "interval": "1h",
    "side": "long",
    "entry": 67.66,
    "stop": 66.3551387742608,
    "target": 70.26972245147839,
-   "time": 1797969600000
-  },
-  {
-   "symbol": "LTC-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 43.013,
-   "stop": 42.21093598254449,
-   "target": 44.617128034911005,
-   "time": 1797969600000
-  },
-  {
-   "symbol": "SOL-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 59.84,
-   "stop": 58.77576397233338,
-   "target": 61.96847205533326,
-   "time": 1797969600000
-  },
-  {
-   "symbol": "STRK-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 0.05319,
-   "stop": 0.05046781579897145,
-   "target": 0.0586343684020571,
-   "time": 1797969600000
-  },
-  {
-   "symbol": "XRP-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 0.7682,
-   "stop": 0.7568150424381878,
-   "target": 0.7909699151236245,
-   "time": 1797969600000
-  },
-  {
-   "symbol": "ZEC-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 729.98,
-   "stop": 701.6078796240128,
-   "target": 786.7242407519744,
    "time": 1797969600000
   }
  ],
@@ -1982,6 +1928,90 @@
    "result": "stop",
    "move_pct": -2.327,
    "margin_pct": -24.27
+  },
+  {
+   "symbol": "ETH-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 1523.72,
+   "exit": 1578.4680378677651,
+   "stop": 1496.3459810661175,
+   "target": 1578.4680378677651,
+   "open_time": 1797969600000,
+   "close_time": 1797990658720,
+   "result": "target",
+   "move_pct": 3.593,
+   "margin_pct": 34.93
+  },
+  {
+   "symbol": "LTC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 43.013,
+   "exit": 42.21093598254449,
+   "stop": 42.21093598254449,
+   "target": 44.617128034911005,
+   "open_time": 1797969600000,
+   "close_time": 1797990694210,
+   "result": "stop",
+   "move_pct": -1.865,
+   "margin_pct": -19.65
+  },
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 59.84,
+   "exit": 61.96847205533326,
+   "stop": 58.77576397233338,
+   "target": 61.96847205533326,
+   "open_time": 1797969600000,
+   "close_time": 1797990737698,
+   "result": "target",
+   "move_pct": 3.557,
+   "margin_pct": 34.57
+  },
+  {
+   "symbol": "STRK-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.05319,
+   "exit": 0.05537,
+   "stop": 0.05046781579897145,
+   "target": 0.0586343684020571,
+   "open_time": 1797969600000,
+   "close_time": 1797987600000,
+   "result": "reverse",
+   "move_pct": 4.099,
+   "margin_pct": 39.99
+  },
+  {
+   "symbol": "XRP-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.7682,
+   "exit": 0.7909699151236245,
+   "stop": 0.7568150424381878,
+   "target": 0.7909699151236245,
+   "open_time": 1797969600000,
+   "close_time": 1797990763041,
+   "result": "target",
+   "move_pct": 2.964,
+   "margin_pct": 28.64
+  },
+  {
+   "symbol": "ZEC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 729.98,
+   "exit": 786.7242407519744,
+   "stop": 701.6078796240128,
+   "target": 786.7242407519744,
+   "open_time": 1797969600000,
+   "close_time": 1797990765830,
+   "result": "target",
+   "move_pct": 7.773,
+   "margin_pct": 76.73
   }
  ],
  "settings": {
@@ -1991,5 +2021,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797976696545
+ "updated": 1797990769844
 }
