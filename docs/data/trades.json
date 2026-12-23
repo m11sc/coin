@@ -1,6 +1,33 @@
 {
  "open": [
   {
+   "symbol": "ADA-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.12458,
+   "stop": 0.12703166358325457,
+   "target": 0.11967667283349082,
+   "time": 1798034400000
+  },
+  {
+   "symbol": "NEAR-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 2.1324,
+   "stop": 2.184716155784421,
+   "target": 2.027767688431159,
+   "time": 1798034400000
+  },
+  {
+   "symbol": "SUI-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.5571,
+   "stop": 0.5680150506955758,
+   "target": 0.5352698986088485,
+   "time": 1798034400000
+  },
+  {
    "symbol": "VVV-USD",
    "interval": "1h",
    "side": "long",
@@ -2035,5 +2062,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798012672895
+ "updated": 1798039221175
 }
