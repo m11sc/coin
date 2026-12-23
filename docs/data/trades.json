@@ -1,42 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "ADA-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.12458,
-   "stop": 0.12703166358325457,
-   "target": 0.11967667283349082,
-   "time": 1798034400000
-  },
-  {
-   "symbol": "NEAR-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 2.1324,
-   "stop": 2.184716155784421,
-   "target": 2.027767688431159,
-   "time": 1798034400000
-  },
-  {
-   "symbol": "SUI-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.5571,
-   "stop": 0.5680150506955758,
-   "target": 0.5352698986088485,
-   "time": 1798034400000
-  },
-  {
-   "symbol": "VVV-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 29.501,
-   "stop": 28.5349964990749,
-   "target": 31.4330070018502,
-   "time": 1798005600000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2053,6 +2016,62 @@
    "result": "stop",
    "move_pct": -1.929,
    "margin_pct": -20.29
+  },
+  {
+   "symbol": "ADA-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.12458,
+   "exit": 0.12703166358325457,
+   "stop": 0.12703166358325457,
+   "target": 0.11967667283349082,
+   "open_time": 1798034400000,
+   "close_time": 1798058632843,
+   "result": "stop",
+   "move_pct": -1.968,
+   "margin_pct": -20.68
+  },
+  {
+   "symbol": "NEAR-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 2.1324,
+   "exit": 2.184716155784421,
+   "stop": 2.184716155784421,
+   "target": 2.027767688431159,
+   "open_time": 1798034400000,
+   "close_time": 1798058768428,
+   "result": "stop",
+   "move_pct": -2.453,
+   "margin_pct": -25.53
+  },
+  {
+   "symbol": "SUI-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.5571,
+   "exit": 0.5680150506955758,
+   "stop": 0.5680150506955758,
+   "target": 0.5352698986088485,
+   "open_time": 1798034400000,
+   "close_time": 1798058821541,
+   "result": "stop",
+   "move_pct": -1.959,
+   "margin_pct": -20.59
+  },
+  {
+   "symbol": "VVV-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 29.501,
+   "exit": 31.4330070018502,
+   "stop": 28.5349964990749,
+   "target": 31.4330070018502,
+   "open_time": 1798005600000,
+   "close_time": 1798058840764,
+   "result": "target",
+   "move_pct": 6.549,
+   "margin_pct": 64.49
   }
  ],
  "settings": {
@@ -2062,5 +2081,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798039221175
+ "updated": 1798058859324
 }
