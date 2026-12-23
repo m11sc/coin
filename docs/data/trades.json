@@ -1,13 +1,13 @@
 {
  "open": [
   {
-   "symbol": "HYPE-USD",
+   "symbol": "VVV-USD",
    "interval": "1h",
    "side": "long",
-   "entry": 67.66,
-   "stop": 66.3551387742608,
-   "target": 70.26972245147839,
-   "time": 1797969600000
+   "entry": 29.501,
+   "stop": 28.5349964990749,
+   "target": 31.4330070018502,
+   "time": 1798005600000
   }
  ],
  "closed": [
@@ -2012,6 +2012,20 @@
    "result": "target",
    "move_pct": 7.773,
    "margin_pct": 76.73
+  },
+  {
+   "symbol": "HYPE-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 67.66,
+   "exit": 66.3551387742608,
+   "stop": 66.3551387742608,
+   "target": 70.26972245147839,
+   "open_time": 1797969600000,
+   "close_time": 1798012571015,
+   "result": "stop",
+   "move_pct": -1.929,
+   "margin_pct": -20.29
   }
  ],
  "settings": {
@@ -2021,5 +2035,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1797990769844
+ "updated": 1798012672895
 }
