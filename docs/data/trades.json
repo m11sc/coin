@@ -1,15 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "DOGE-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 0.05018,
-   "stop": 0.049382018085971764,
-   "target": 0.05177596382805648,
-   "time": 1798153200000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2082,6 +2072,20 @@
    "result": "target",
    "move_pct": 6.549,
    "margin_pct": 64.49
+  },
+  {
+   "symbol": "DOGE-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.05018,
+   "exit": 0.04975,
+   "stop": 0.049382018085971764,
+   "target": 0.05177596382805648,
+   "open_time": 1798153200000,
+   "close_time": 1798221600000,
+   "result": "reverse",
+   "move_pct": -0.857,
+   "margin_pct": -9.57
   }
  ],
  "settings": {
@@ -2091,5 +2095,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798157178678
+ "updated": 1798225229143
 }
