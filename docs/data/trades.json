@@ -1,6 +1,15 @@
 {
  "open": [
   {
+   "symbol": "BTC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 49590.66,
+   "stop": 49097.11182465333,
+   "target": 50577.75635069335,
+   "time": 1798308000000
+  },
+  {
    "symbol": "HYPE-USD",
    "interval": "1h",
    "side": "long",
@@ -2119,5 +2128,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798300578997
+ "updated": 1798314562547
 }
