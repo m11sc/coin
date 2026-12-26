@@ -1,24 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "BTC-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 49590.66,
-   "stop": 49097.11182465333,
-   "target": 50577.75635069335,
-   "time": 1798308000000
-  },
-  {
-   "symbol": "HYPE-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 69.84,
-   "stop": 69.08488261507284,
-   "target": 71.35023476985432,
-   "time": 1798293600000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2119,6 +2100,34 @@
    "result": "stop",
    "move_pct": -1.331,
    "margin_pct": -14.31
+  },
+  {
+   "symbol": "BTC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 49590.66,
+   "exit": 49097.11182465333,
+   "stop": 49097.11182465333,
+   "target": 50577.75635069335,
+   "open_time": 1798308000000,
+   "close_time": 1798326157830,
+   "result": "stop",
+   "move_pct": -0.995,
+   "margin_pct": -10.95
+  },
+  {
+   "symbol": "HYPE-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 69.84,
+   "exit": 69.08488261507284,
+   "stop": 69.08488261507284,
+   "target": 71.35023476985432,
+   "open_time": 1798293600000,
+   "close_time": 1798326211211,
+   "result": "stop",
+   "move_pct": -1.081,
+   "margin_pct": -11.81
   }
  ],
  "settings": {
@@ -2128,5 +2137,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798314562547
+ "updated": 1798326331745
 }
