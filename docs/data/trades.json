@@ -1,5 +1,15 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "XRP-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.8061,
+   "stop": 0.7978595696142656,
+   "target": 0.8225808607714689,
+   "time": 1798398000000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2137,5 +2147,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798326331745
+ "updated": 1798402670184
 }
