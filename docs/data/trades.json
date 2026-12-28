@@ -1,5 +1,15 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "HYPE-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 67.94,
+   "stop": 67.0212427664055,
+   "target": 69.77751446718896,
+   "time": 1798455600000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2151,5 +2161,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798415749779
+ "updated": 1798459601362
 }
