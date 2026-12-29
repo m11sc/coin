@@ -8,15 +8,6 @@
    "stop": 0.12481038525663665,
    "target": 0.11961922948672668,
    "time": 1798542000000
-  },
-  {
-   "symbol": "HYPE-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 67.94,
-   "stop": 67.0212427664055,
-   "target": 69.77751446718896,
-   "time": 1798455600000
   }
  ],
  "closed": [
@@ -2175,6 +2166,20 @@
    "result": "stop",
    "move_pct": -1.561,
    "margin_pct": -16.61
+  },
+  {
+   "symbol": "HYPE-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 67.94,
+   "exit": 67.0212427664055,
+   "stop": 67.0212427664055,
+   "target": 69.77751446718896,
+   "open_time": 1798455600000,
+   "close_time": 1798575552290,
+   "result": "stop",
+   "move_pct": -1.352,
+   "margin_pct": -14.52
   }
  ],
  "settings": {
@@ -2184,5 +2189,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798547591842
+ "updated": 1798575659635
 }
