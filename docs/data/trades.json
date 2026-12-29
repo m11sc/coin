@@ -1,6 +1,15 @@
 {
  "open": [
   {
+   "symbol": "ADA-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.12308,
+   "stop": 0.12481038525663665,
+   "target": 0.11961922948672668,
+   "time": 1798542000000
+  },
+  {
    "symbol": "HYPE-USD",
    "interval": "1h",
    "side": "long",
@@ -8,15 +17,6 @@
    "stop": 67.0212427664055,
    "target": 69.77751446718896,
    "time": 1798455600000
-  },
-  {
-   "symbol": "LINK-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 7.72,
-   "stop": 7.599522015086514,
-   "target": 7.960955969826971,
-   "time": 1798513200000
   }
  ],
  "closed": [
@@ -2161,6 +2161,20 @@
    "result": "stop",
    "move_pct": -1.022,
    "margin_pct": -11.22
+  },
+  {
+   "symbol": "LINK-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 7.72,
+   "exit": 7.599522015086514,
+   "stop": 7.599522015086514,
+   "target": 7.960955969826971,
+   "open_time": 1798513200000,
+   "close_time": 1798547521024,
+   "result": "stop",
+   "move_pct": -1.561,
+   "margin_pct": -16.61
   }
  ],
  "settings": {
@@ -2170,5 +2184,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798517865610
+ "updated": 1798547591842
 }
