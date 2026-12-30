@@ -10,13 +10,13 @@
    "time": 1798542000000
   },
   {
-   "symbol": "TAO-USD",
+   "symbol": "BTC-USD",
    "interval": "1h",
    "side": "long",
-   "entry": 180.91,
-   "stop": 177.3209096413187,
-   "target": 188.0881807173626,
-   "time": 1798588800000
+   "entry": 48567.95,
+   "stop": 48009.928088016655,
+   "target": 49683.99382396668,
+   "time": 1798614000000
   }
  ],
  "closed": [
@@ -2189,6 +2189,20 @@
    "result": "stop",
    "move_pct": -1.352,
    "margin_pct": -14.52
+  },
+  {
+   "symbol": "TAO-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 180.91,
+   "exit": 177.3209096413187,
+   "stop": 177.3209096413187,
+   "target": 188.0881807173626,
+   "open_time": 1798588800000,
+   "close_time": 1798617884271,
+   "result": "stop",
+   "move_pct": -1.984,
+   "margin_pct": -20.84
   }
  ],
  "settings": {
@@ -2198,5 +2212,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798593843918
+ "updated": 1798617914673
 }
