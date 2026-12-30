@@ -1,15 +1,6 @@
 {
  "open": [
   {
-   "symbol": "ADA-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.12308,
-   "stop": 0.12481038525663665,
-   "target": 0.11961922948672668,
-   "time": 1798542000000
-  },
-  {
    "symbol": "BTC-USD",
    "interval": "1h",
    "side": "long",
@@ -2203,6 +2194,20 @@
    "result": "stop",
    "move_pct": -1.984,
    "margin_pct": -20.84
+  },
+  {
+   "symbol": "ADA-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.12308,
+   "exit": 0.12481038525663665,
+   "stop": 0.12481038525663665,
+   "target": 0.11961922948672668,
+   "open_time": 1798542000000,
+   "close_time": 1798646075567,
+   "result": "stop",
+   "move_pct": -1.406,
+   "margin_pct": -15.06
   }
  ],
  "settings": {
@@ -2212,5 +2217,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798617914673
+ "updated": 1798646228323
 }
