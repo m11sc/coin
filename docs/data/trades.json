@@ -1,13 +1,13 @@
 {
  "open": [
   {
-   "symbol": "BTC-USD",
+   "symbol": "AAVE-USD",
    "interval": "1h",
-   "side": "long",
-   "entry": 48567.95,
-   "stop": 48009.928088016655,
-   "target": 49683.99382396668,
-   "time": 1798614000000
+   "side": "short",
+   "entry": 92.2,
+   "stop": 93.96296105756528,
+   "target": 88.67407788486943,
+   "time": 1798660800000
   }
  ],
  "closed": [
@@ -2208,6 +2208,20 @@
    "result": "stop",
    "move_pct": -1.406,
    "margin_pct": -15.06
+  },
+  {
+   "symbol": "BTC-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 48567.95,
+   "exit": 48217.04,
+   "stop": 48009.928088016655,
+   "target": 49683.99382396668,
+   "open_time": 1798614000000,
+   "close_time": 1798664400000,
+   "result": "reverse",
+   "move_pct": -0.723,
+   "margin_pct": -8.23
   }
  ],
  "settings": {
@@ -2217,5 +2231,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798646228323
+ "updated": 1798667103520
 }
