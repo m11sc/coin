@@ -1,13 +1,31 @@
 {
  "open": [
   {
-   "symbol": "AAVE-USD",
+   "symbol": "HBAR-USD",
    "interval": "1h",
-   "side": "short",
-   "entry": 92.2,
-   "stop": 93.96296105756528,
-   "target": 88.67407788486943,
-   "time": 1798660800000
+   "side": "long",
+   "entry": 0.04598,
+   "stop": 0.04508069465593955,
+   "target": 0.04777861068812089,
+   "time": 1798675200000
+  },
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 61.44,
+   "stop": 60.45372432318181,
+   "target": 63.412551353636374,
+   "time": 1798675200000
+  },
+  {
+   "symbol": "SUI-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.5695,
+   "stop": 0.5574267227798546,
+   "target": 0.5936465544402909,
+   "time": 1798675200000
   }
  ],
  "closed": [
@@ -2222,6 +2240,20 @@
    "result": "reverse",
    "move_pct": -0.723,
    "margin_pct": -8.23
+  },
+  {
+   "symbol": "AAVE-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 92.2,
+   "exit": 93.96296105756528,
+   "stop": 93.96296105756528,
+   "target": 88.67407788486943,
+   "open_time": 1798660800000,
+   "close_time": 1798682169979,
+   "result": "stop",
+   "move_pct": -1.912,
+   "margin_pct": -20.12
   }
  ],
  "settings": {
@@ -2231,5 +2263,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798667103520
+ "updated": 1798682325113
 }
