@@ -1,33 +1,5 @@
 {
- "open": [
-  {
-   "symbol": "HBAR-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 0.04598,
-   "stop": 0.04508069465593955,
-   "target": 0.04777861068812089,
-   "time": 1798675200000
-  },
-  {
-   "symbol": "SOL-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 61.44,
-   "stop": 60.45372432318181,
-   "target": 63.412551353636374,
-   "time": 1798675200000
-  },
-  {
-   "symbol": "SUI-USD",
-   "interval": "1h",
-   "side": "long",
-   "entry": 0.5695,
-   "stop": 0.5574267227798546,
-   "target": 0.5936465544402909,
-   "time": 1798675200000
-  }
- ],
+ "open": [],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2254,6 +2226,48 @@
    "result": "stop",
    "move_pct": -1.912,
    "margin_pct": -20.12
+  },
+  {
+   "symbol": "HBAR-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.04598,
+   "exit": 0.04508069465593955,
+   "stop": 0.04508069465593955,
+   "target": 0.04777861068812089,
+   "open_time": 1798675200000,
+   "close_time": 1798735769412,
+   "result": "stop",
+   "move_pct": -1.956,
+   "margin_pct": -20.56
+  },
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 61.44,
+   "exit": 60.45372432318181,
+   "stop": 60.45372432318181,
+   "target": 63.412551353636374,
+   "open_time": 1798675200000,
+   "close_time": 1798735845399,
+   "result": "stop",
+   "move_pct": -1.605,
+   "margin_pct": -17.05
+  },
+  {
+   "symbol": "SUI-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 0.5695,
+   "exit": 0.5574267227798546,
+   "stop": 0.5574267227798546,
+   "target": 0.5936465544402909,
+   "open_time": 1798675200000,
+   "close_time": 1798735850680,
+   "result": "stop",
+   "move_pct": -2.12,
+   "margin_pct": -22.2
   }
  ],
  "settings": {
@@ -2263,5 +2277,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798682325113
+ "updated": 1798735882629
 }
