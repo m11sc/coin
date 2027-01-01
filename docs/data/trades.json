@@ -1,5 +1,15 @@
 {
- "open": [],
+ "open": [
+  {
+   "symbol": "SOL-USD",
+   "interval": "1h",
+   "side": "long",
+   "entry": 60.59,
+   "stop": 59.81038070108343,
+   "target": 62.149238597833154,
+   "time": 1798794000000
+  }
+ ],
  "closed": [
   {
    "symbol": "PUMP-USD",
@@ -2277,5 +2287,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798735882629
+ "updated": 1798798882537
 }
