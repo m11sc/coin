@@ -17,15 +17,6 @@
    "stop": 0.5491914195844831,
    "target": 0.5180171608310336,
    "time": 1798840800000
-  },
-  {
-   "symbol": "XRP-USD",
-   "interval": "1h",
-   "side": "short",
-   "entry": 0.7293,
-   "stop": 0.7388000726275668,
-   "target": 0.7102998547448662,
-   "time": 1798840800000
   }
  ],
  "closed": [
@@ -2310,6 +2301,20 @@
    "result": "stop",
    "move_pct": -1.287,
    "margin_pct": -13.87
+  },
+  {
+   "symbol": "XRP-USD",
+   "interval": "1h",
+   "side": "short",
+   "entry": 0.7293,
+   "exit": 0.7215,
+   "stop": 0.7388000726275668,
+   "target": 0.7102998547448662,
+   "open_time": 1798840800000,
+   "close_time": 1798858800000,
+   "result": "reverse",
+   "move_pct": 1.07,
+   "margin_pct": 9.7
   }
  ],
  "settings": {
@@ -2319,5 +2324,5 @@
   "stop_atr": 1.5,
   "take_atr": 3.0
  },
- "updated": 1798847211506
+ "updated": 1798861560917
 }
